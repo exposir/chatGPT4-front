@@ -1,5 +1,7 @@
 # chatGPT4 教你面试
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 <aside>
 💡 听君一席话，胜读十年书。读万卷书不如行万里路，行万里路不如阅人无数，阅人无数不如名师指路。
 
